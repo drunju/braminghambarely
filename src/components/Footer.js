@@ -7,8 +7,8 @@ export default function Footer() {
             <div className="max-w-7xl mx-auto px-6 sm:px-10">
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
                     <div className="col-span-1 md:col-span-2 space-y-6">
-                        <Link href="/" className="text-3xl font-black tracking-tighter text-gradient">
-                            BRAMINGHAM
+                        <Link href="/" className="text-3xl font-black tracking-tighter text-gradient font-marker">
+                            BRAMINGHAM BARELY
                         </Link>
                         <p className="text-gray-500 font-medium max-w-sm">
                             The premier British agency for elite digital creators. Bespoke management for the bold.

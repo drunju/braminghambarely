@@ -10,14 +10,15 @@ export default {
             colors: {
                 background: "var(--background)",
                 foreground: "var(--foreground)",
-                primary: "#ef3966",
+                primary: "#ff66c4",
                 luxury: {
                     gold: "#D4AF37",
-                    pink: "#ef3966",
+                    pink: "#ff66c4",
                 }
             },
             fontFamily: {
                 jakarta: ["var(--font-jakarta)"],
+                marker: ["var(--font-marker)"],
             },
         },
     },
